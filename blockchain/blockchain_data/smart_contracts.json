@@ -1,0 +1,41 @@
+{
+  "contract_id": "0xDRAP_CLINICAL_FORMULARY_SC_V1",
+  "contract_version": 6,
+  "stream_updated_at": "2026-12-05 11:34:40",
+  "extracted_symptoms": [
+    "Pain",
+    "Fever",
+    "Headache",
+    "Vomiting"
+  ],
+  "pain_points": [
+    "Headache / Cephalalgia",
+    "Systemic Fever / Pyrexia",
+    "Nausea / Vomiting (GI Distress)"
+  ],
+  "drap_medicines": [
+    {
+      "symptom": "Headache / Pain",
+      "medicine": "Tab Panadol (Paracetamol 500mg)",
+      "drap_reg": "DRAP #001245",
+      "short_rx": "500-1000mg PO Q6H PRN (max 4g/24h)"
+    },
+    {
+      "symptom": "Fever / Infection",
+      "medicine": "Tab Panadol Extra / Tab Augmentin 1g",
+      "drap_reg": "DRAP #002194 / #004512",
+      "short_rx": "Paracetamol Q6H PRN; CBC, CRP, Blood Culture"
+    },
+    {
+      "symptom": "Vomiting / Nausea",
+      "medicine": "Tab Gravinate (50mg) + Cap Risek (20mg)",
+      "drap_reg": "DRAP #004810 / #021489",
+      "short_rx": "1 tab TDS PRN + ORS hydration"
+    }
+  ],
+  "diagnoses": [
+    "Neurological / febrile headache assessment; rule out meningeal signs",
+    "CBC, CRP, Blood Cultures, Serum Lactate",
+    "Serum Electrolytes (Na+/K+), Hydration & Gastric Assessment"
+  ]
+}

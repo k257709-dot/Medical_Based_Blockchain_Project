@@ -1,0 +1,169 @@
+{
+  "version": "2.4.0",
+  "last_fetched": "2026-12-05 09:39:58",
+  "regulatory_bodies": [
+    "U.S. Department of Health and Human Services (HHS) - Office for Civil Rights (OCR)",
+    "European Data Protection Board (EDPB) / European Commission (EUR-Lex)",
+    "Drug Regulatory Authority of Pakistan (DRAP) - Ministry of National Health Services"
+  ],
+  "hipaa": {
+    "framework": "Health Insurance Portability and Accountability Act (HIPAA)",
+    "enacted_by": "U.S. Federal Government / HHS OCR",
+    "rules": [
+      {
+        "rule_id": "HIPAA_PRIVACY_45CFR164_502",
+        "title": "Privacy Rule - Permissible Uses and Disclosures",
+        "requirement": "Covered entities may not use or disclose PHI except as permitted or required by law or authorized in writing by the individual.",
+        "applies_to": "All patient clinical narratives, notes, and records"
+      },
+      {
+        "rule_id": "HIPAA_SAFE_HARBOR_DEID",
+        "title": "Safe Harbor De-Identification Standard (45 CFR \u00a7164.514(b)(2))",
+        "requirement": "Removal of 18 specific personal identifiers: names, geographic subdivisions, all elements of dates, telephone/fax numbers, email, SSN/CNIC, medical record numbers, account numbers, biometric data, IP/device IDs.",
+        "action": "Automated redaction prior to forwarding to BioBERT NLP layer"
+      },
+      {
+        "rule_id": "HIPAA_SECURITY_TECHNICAL",
+        "title": "Security Rule - Technical Safeguards (45 CFR \u00a7164.312)",
+        "requirement": "Access control, audit controls, data integrity verification, and cryptographic transmission security.",
+        "action": "Append-only blockchain stream audit logging"
+      }
+    ]
+  },
+  "gdpr": {
+    "framework": "General Data Protection Regulation (Regulation (EU) 2016/679)",
+    "enacted_by": "European Parliament and Council of the European Union",
+    "rules": [
+      {
+        "article": "Article 5",
+        "title": "Principles Relating to Processing of Personal Data",
+        "requirement": "Data must be processed lawfully, fairly, and transparently; limited to specific explicit purposes; minimized to what is strictly necessary; and maintained with integrity and confidentiality.",
+        "action": "Strict clinical feature minimization"
+      },
+      {
+        "article": "Article 9",
+        "title": "Processing of Special Categories of Personal Data (Health Data)",
+        "requirement": "Processing of genetic data, biometric data, and health data is prohibited unless explicit consent is obtained or processing is necessary for healthcare provision or vital medical interests.",
+        "action": "Cryptographic consent and lawful basis validation"
+      },
+      {
+        "article": "Article 32",
+        "title": "Security of Processing",
+        "requirement": "Implementation of pseudonymisation, encryption, regular testing, and continuous audit integrity.",
+        "action": "Cryptographic hashing and PoA blockchain stream sealing"
+      }
+    ]
+  },
+  "pakistan_policy": {
+    "policy_id": "PAK_DRAP_ACT_2012_NEML",
+    "title": "Drug Regulatory Authority of Pakistan (DRAP) Act 2012 & National Essential Medicines List",
+    "authority": "Drug Regulatory Authority of Pakistan (DRAP), Islamabad",
+    "status": "HARDCODED_MANDATORY_IN_GOVERNANCE_MODE",
+    "description": "All clinical diagnosis-to-treatment mapping, pharmaceutical prescriptions, and medication regimens MUST strictly follow drugs approved and registered by DRAP and actively available within Pakistan. Global medicines not licensed or available in Pakistan are barred from prescription.",
+    "formulary_constraints": {
+      "country": "Pakistan",
+      "jurisdiction": "National / Provincial Health Departments",
+      "mandatory_local_brands": true,
+      "pricing_schedule": "DRAP Maximum Retail Price (MRP) & Schedule D/G Controlled Lists",
+      "approved_reference_formulary": [
+        {
+          "category": "Analgesic / Antipyretic",
+          "molecule": "Paracetamol",
+          "pakistan_brands": [
+            "Panadol",
+            "Calpol",
+            "Disprol"
+          ]
+        },
+        {
+          "category": "Antibiotic (Broad Spectrum)",
+          "molecule": "Amoxicillin + Clavulanic Acid",
+          "pakistan_brands": [
+            "Augmentin",
+            "Curam",
+            "Amoclav"
+          ]
+        },
+        {
+          "category": "Antibiotic (Cephalosporin)",
+          "molecule": "Cefixime",
+          "pakistan_brands": [
+            "Cefspan",
+            "Caricef",
+            "Maxpan"
+          ]
+        },
+        {
+          "category": "Antibiotic (Macrolide)",
+          "molecule": "Azithromycin",
+          "pakistan_brands": [
+            "Azomax",
+            "Zithro",
+            "Azi"
+          ]
+        },
+        {
+          "category": "Antihistamine",
+          "molecule": "Loratadine / Fexofenadine",
+          "pakistan_brands": [
+            "Softin",
+            "Telfast",
+            "Fexit"
+          ]
+        },
+        {
+          "category": "Antacid / PPI",
+          "molecule": "Omeprazole / Esomeprazole",
+          "pakistan_brands": [
+            "Risek",
+            "Omega",
+            "Nexum"
+          ]
+        },
+        {
+          "category": "Antidiabetic",
+          "molecule": "Metformin HCl",
+          "pakistan_brands": [
+            "Glucophage",
+            "Neodipar"
+          ]
+        },
+        {
+          "category": "Cardiovascular / Beta Blocker",
+          "molecule": "Bisoprolol Fumarate",
+          "pakistan_brands": [
+            "Concor",
+            "Bisocor"
+          ]
+        },
+        {
+          "category": "Cardiovascular / Calcium Blocker",
+          "molecule": "Amlodipine Besylate",
+          "pakistan_brands": [
+            "Norvasc",
+            "Amcard"
+          ]
+        },
+        {
+          "category": "Bronchodilator",
+          "molecule": "Salbutamol Inhaler",
+          "pakistan_brands": [
+            "Ventolin",
+            "Aerolin"
+          ]
+        },
+        {
+          "category": "Emergency IV Antibiotic",
+          "molecule": "Ceftriaxone Sodium",
+          "pakistan_brands": [
+            "Rocephin",
+            "Epicephin",
+            "Oxidil"
+          ]
+        }
+      ]
+    }
+  },
+  "fetch_source": "Authorized Regulatory Gateway (HHS OCR / EDPB / DRAP PK)",
+  "network_mode": "Online Live Sync"
+}

@@ -1,0 +1,1367 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-11-21 18:45:19",
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "merkle_root": "de6bee253df2f5ade02fc0e5cc1e4e192e2606b390fc1814eca837db6304e59a",
+    "transactions": [
+      {
+        "txid": "de6bee253df2f5ade02fc0e5cc1e4e192e2606b390fc1814eca837db6304e59a",
+        "stream": "clinical_governance_stream",
+        "key": "GENESIS_ROOT",
+        "data": {
+          "message": "Clinical AI Governance Ledger Initialized",
+          "network": "Healthcare-PoA-PrivateNet",
+          "consensus": "Cryptographic Proof-of-Authority",
+          "standard": "BioBERT + MIMIC-IV-ED + Regulatory Streams"
+        },
+        "publisher": "0x0000000000000000000000000000000000000000",
+        "timestamp": "2026-11-21 18:45:19",
+        "block_index": 0
+      }
+    ],
+    "nonce": 100,
+    "hash": "feeb706c0115d066956b179a495d081a2e3effbdc594728008714bd5b9e6bd9e"
+  },
+  {
+    "index": 1,
+    "timestamp": "2026-11-21 18:46:38",
+    "previous_hash": "feeb706c0115d066956b179a495d081a2e3effbdc594728008714bd5b9e6bd9e",
+    "merkle_root": "4bbcb2b80df99db9375fe0688a42cb42dc711f7954c896f496e9b51b9289af86",
+    "transactions": [
+      {
+        "txid": "4bbcb2b80df99db9375fe0688a42cb42dc711f7954c896f496e9b51b9289af86",
+        "stream": "clinical_governance_stream",
+        "key": "POLICY_HIPAA_SAFE_HARBOR",
+        "data": {
+          "framework": "Health Insurance Portability and Accountability Act (HIPAA)",
+          "enacted_by": "U.S. Federal Government / HHS OCR",
+          "rules": [
+            {
+              "rule_id": "HIPAA_PRIVACY_45CFR164_502",
+              "title": "Privacy Rule - Permissible Uses and Disclosures",
+              "requirement": "Covered entities may not use or disclose PHI except as permitted or required by law or authorized in writing by the individual.",
+              "applies_to": "All patient clinical narratives, notes, and records"
+            },
+            {
+              "rule_id": "HIPAA_SAFE_HARBOR_DEID",
+              "title": "Safe Harbor De-Identification Standard (45 CFR \u00a7164.514(b)(2))",
+              "requirement": "Removal of 18 specific personal identifiers: names, geographic subdivisions, all elements of dates, telephone/fax numbers, email, SSN/CNIC, medical record numbers, account numbers, biometric data, IP/device IDs.",
+              "action": "Automated redaction prior to forwarding to BioBERT NLP layer"
+            },
+            {
+              "rule_id": "HIPAA_SECURITY_TECHNICAL",
+              "title": "Security Rule - Technical Safeguards (45 CFR \u00a7164.312)",
+              "requirement": "Access control, audit controls, data integrity verification, and cryptographic transmission security.",
+              "action": "Append-only blockchain stream audit logging"
+            }
+          ]
+        },
+        "data_hash": "e96a0a07780e4e89f474138dfa6a62c6f4c2f8e50bfb1984538c758d195050bd",
+        "publisher": "0xAgenticGovernanceAuthority",
+        "timestamp": "2026-11-21 18:46:38",
+        "block_index": 1
+      }
+    ],
+    "nonce": 1001,
+    "hash": "317b5243a64f0b1f9df6286c850ce7a8da8ae19cc725bcca01e03c171e560426"
+  },
+  {
+    "index": 2,
+    "timestamp": "2026-11-21 18:46:38",
+    "previous_hash": "317b5243a64f0b1f9df6286c850ce7a8da8ae19cc725bcca01e03c171e560426",
+    "merkle_root": "b8b7ae152f29c78f49031d094a78887bc11925b77508366cca9298b351e49390",
+    "transactions": [
+      {
+        "txid": "b8b7ae152f29c78f49031d094a78887bc11925b77508366cca9298b351e49390",
+        "stream": "clinical_governance_stream",
+        "key": "POLICY_GDPR_HEALTH_DATA",
+        "data": {
+          "framework": "General Data Protection Regulation (Regulation (EU) 2016/679)",
+          "enacted_by": "European Parliament and Council of the European Union",
+          "rules": [
+            {
+              "article": "Article 5",
+              "title": "Principles Relating to Processing of Personal Data",
+              "requirement": "Data must be processed lawfully, fairly, and transparently; limited to specific explicit purposes; minimized to what is strictly necessary; and maintained with integrity and confidentiality.",
+              "action": "Strict clinical feature minimization"
+            },
+            {
+              "article": "Article 9",
+              "title": "Processing of Special Categories of Personal Data (Health Data)",
+              "requirement": "Processing of genetic data, biometric data, and health data is prohibited unless explicit consent is obtained or processing is necessary for healthcare provision or vital medical interests.",
+              "action": "Cryptographic consent and lawful basis validation"
+            },
+            {
+              "article": "Article 32",
+              "title": "Security of Processing",
+              "requirement": "Implementation of pseudonymisation, encryption, regular testing, and continuous audit integrity.",
+              "action": "Cryptographic hashing and PoA blockchain stream sealing"
+            }
+          ]
+        },
+        "data_hash": "137485f50e4df8ede554c703cddd31f2941a1d7e67f379181a8402347f90d441",
+        "publisher": "0xAgenticGovernanceAuthority",
+        "timestamp": "2026-11-21 18:46:38",
+        "block_index": 2
+      }
+    ],
+    "nonce": 1002,
+    "hash": "93b1e02f90c550e49f29a3672b0b23e32c0c988c5d6ed65ac468d4e83251164b"
+  },
+  {
+    "index": 3,
+    "timestamp": "2026-11-21 18:46:38",
+    "previous_hash": "93b1e02f90c550e49f29a3672b0b23e32c0c988c5d6ed65ac468d4e83251164b",
+    "merkle_root": "d9ec808ebb2f6f20afb7977410e4efb2879472b1f139d654df07561baa4a3011",
+    "transactions": [
+      {
+        "txid": "d9ec808ebb2f6f20afb7977410e4efb2879472b1f139d654df07561baa4a3011",
+        "stream": "clinical_governance_stream",
+        "key": "POLICY_PAKISTAN_DRAP_MANDATORY",
+        "data": {
+          "policy_id": "PAK_DRAP_ACT_2012_NEML",
+          "title": "Drug Regulatory Authority of Pakistan (DRAP) Act 2012 & National Essential Medicines List",
+          "authority": "Drug Regulatory Authority of Pakistan (DRAP), Islamabad",
+          "status": "HARDCODED_MANDATORY_IN_GOVERNANCE_MODE",
+          "description": "All clinical diagnosis-to-treatment mapping, pharmaceutical prescriptions, and medication regimens MUST strictly follow drugs approved and registered by DRAP and actively available within Pakistan. Global medicines not licensed or available in Pakistan are barred from prescription.",
+          "formulary_constraints": {
+            "country": "Pakistan",
+            "jurisdiction": "National / Provincial Health Departments",
+            "mandatory_local_brands": true,
+            "pricing_schedule": "DRAP Maximum Retail Price (MRP) & Schedule D/G Controlled Lists",
+            "approved_reference_formulary": [
+              {
+                "category": "Analgesic / Antipyretic",
+                "molecule": "Paracetamol",
+                "pakistan_brands": [
+                  "Panadol",
+                  "Calpol",
+                  "Disprol"
+                ]
+              },
+              {
+                "category": "Antibiotic (Broad Spectrum)",
+                "molecule": "Amoxicillin + Clavulanic Acid",
+                "pakistan_brands": [
+                  "Augmentin",
+                  "Curam",
+                  "Amoclav"
+                ]
+              },
+              {
+                "category": "Antibiotic (Cephalosporin)",
+                "molecule": "Cefixime",
+                "pakistan_brands": [
+                  "Cefspan",
+                  "Caricef",
+                  "Maxpan"
+                ]
+              },
+              {
+                "category": "Antibiotic (Macrolide)",
+                "molecule": "Azithromycin",
+                "pakistan_brands": [
+                  "Azomax",
+                  "Zithro",
+                  "Azi"
+                ]
+              },
+              {
+                "category": "Antihistamine",
+                "molecule": "Loratadine / Fexofenadine",
+                "pakistan_brands": [
+                  "Softin",
+                  "Telfast",
+                  "Fexit"
+                ]
+              },
+              {
+                "category": "Antacid / PPI",
+                "molecule": "Omeprazole / Esomeprazole",
+                "pakistan_brands": [
+                  "Risek",
+                  "Omega",
+                  "Nexum"
+                ]
+              },
+              {
+                "category": "Antidiabetic",
+                "molecule": "Metformin HCl",
+                "pakistan_brands": [
+                  "Glucophage",
+                  "Neodipar"
+                ]
+              },
+              {
+                "category": "Cardiovascular / Beta Blocker",
+                "molecule": "Bisoprolol Fumarate",
+                "pakistan_brands": [
+                  "Concor",
+                  "Bisocor"
+                ]
+              },
+              {
+                "category": "Cardiovascular / Calcium Blocker",
+                "molecule": "Amlodipine Besylate",
+                "pakistan_brands": [
+                  "Norvasc",
+                  "Amcard"
+                ]
+              },
+              {
+                "category": "Bronchodilator",
+                "molecule": "Salbutamol Inhaler",
+                "pakistan_brands": [
+                  "Ventolin",
+                  "Aerolin"
+                ]
+              },
+              {
+                "category": "Emergency IV Antibiotic",
+                "molecule": "Ceftriaxone Sodium",
+                "pakistan_brands": [
+                  "Rocephin",
+                  "Epicephin",
+                  "Oxidil"
+                ]
+              }
+            ]
+          }
+        },
+        "data_hash": "02eb0fe4aa1206ffb31e1bf9ad01d4e642d956be86f3e1082d2b70a4a70db9aa",
+        "publisher": "0xAgenticGovernanceAuthority",
+        "timestamp": "2026-11-21 18:46:38",
+        "block_index": 3
+      }
+    ],
+    "nonce": 1003,
+    "hash": "3de0dd97b6a41edb42aacf92fdebaefa7afbec2da4fb6ccee8072bdb54d9565f"
+  },
+  {
+    "index": 4,
+    "timestamp": "2026-11-21 18:46:38",
+    "previous_hash": "3de0dd97b6a41edb42aacf92fdebaefa7afbec2da4fb6ccee8072bdb54d9565f",
+    "merkle_root": "7f33b8dbe2c1011d7bd35a85e6456452ab8bdf4f7882be148a59535eb73dd597",
+    "transactions": [
+      {
+        "txid": "7f33b8dbe2c1011d7bd35a85e6456452ab8bdf4f7882be148a59535eb73dd597",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261121_184638",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-11-21 18:46:38",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [
+            "Patient Legal Name",
+            "Patient Contact / Phone Number",
+            "National Identity / CNIC Number"
+          ],
+          "raw_text_length": 102,
+          "sanitized_text_length": 135
+        },
+        "data_hash": "9ddfe76c9ed48544b9a8b685b7f67ef4d032de845be3a431b4a5cd5f967d2428",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-11-21 18:46:38",
+        "block_index": 4
+      }
+    ],
+    "nonce": 1004,
+    "hash": "105ad7cdc0735d5f865c1f63badd27438c617ce2ae96aee31f1bc2362cc7d5ab"
+  },
+  {
+    "index": 5,
+    "timestamp": "2026-11-21 18:58:46",
+    "previous_hash": "105ad7cdc0735d5f865c1f63badd27438c617ce2ae96aee31f1bc2362cc7d5ab",
+    "merkle_root": "3398233f0e7b46dfcea724128b806f2247aa8d07ce497a17f54b4c46dbd5e31a",
+    "transactions": [
+      {
+        "txid": "3398233f0e7b46dfcea724128b806f2247aa8d07ce497a17f54b4c46dbd5e31a",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261121_185846",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-11-21 18:58:46",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [
+            "National Identity / CNIC Number",
+            "Patient Legal Name"
+          ],
+          "raw_text_length": 187,
+          "sanitized_text_length": 211
+        },
+        "data_hash": "1ddcc28b63896ac933bb2eae7e6406defbbaf085a1e1c0420b986ab3be605ceb",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-11-21 18:58:46",
+        "block_index": 5
+      }
+    ],
+    "nonce": 1005,
+    "hash": "082a0dba5e69fcaa053b71291944b56a598a7b23f351a9b3d5150cf122f3fc88"
+  },
+  {
+    "index": 6,
+    "timestamp": "2026-11-21 19:03:50",
+    "previous_hash": "082a0dba5e69fcaa053b71291944b56a598a7b23f351a9b3d5150cf122f3fc88",
+    "merkle_root": "ad2e1e08df907c6cc7e77d5d68d1912aefedfc53406bb44bf371dd283685b969",
+    "transactions": [
+      {
+        "txid": "ad2e1e08df907c6cc7e77d5d68d1912aefedfc53406bb44bf371dd283685b969",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261121_190350",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-11-21 19:03:50",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [
+            "Medical Record Number (MRN)",
+            "National Identity / CNIC Number",
+            "Patient Legal Name"
+          ],
+          "raw_text_length": 566,
+          "sanitized_text_length": 589
+        },
+        "data_hash": "58fe011c479bae49d38bec6426dedab29d19d2eb62688906dff4c4b39ee0eac5",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-11-21 19:03:50",
+        "block_index": 6
+      }
+    ],
+    "nonce": 1006,
+    "hash": "aec7c3442026b9b1b8e613163ec6c14c71dd8615103a736b0aa61ffb42af5c73"
+  },
+  {
+    "index": 7,
+    "timestamp": "2026-11-21 19:20:50",
+    "previous_hash": "aec7c3442026b9b1b8e613163ec6c14c71dd8615103a736b0aa61ffb42af5c73",
+    "merkle_root": "a37691054a8b257b6248c475828ff0fa0c0a0a43f5c9b7dc9cde2c1d1bcc0dd5",
+    "transactions": [
+      {
+        "txid": "a37691054a8b257b6248c475828ff0fa0c0a0a43f5c9b7dc9cde2c1d1bcc0dd5",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261121_192050",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-11-21 19:20:50",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [],
+          "raw_text_length": 3428,
+          "sanitized_text_length": 3428
+        },
+        "data_hash": "b57932fbceab4fba56952b4a18b38dadff4392dc4dad8d5f16fe91f38dc0197e",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-11-21 19:20:50",
+        "block_index": 7
+      }
+    ],
+    "nonce": 1007,
+    "hash": "f8c23b4ff3b003fd7801248d8af68e6b3b3c478645f7f54068b4d86550ada1a8"
+  },
+  {
+    "index": 8,
+    "timestamp": "2026-11-21 19:25:54",
+    "previous_hash": "f8c23b4ff3b003fd7801248d8af68e6b3b3c478645f7f54068b4d86550ada1a8",
+    "merkle_root": "444a3ecbed89c9d1ae8501c6f9468e4e490530210a59ead6bddd0b73bf37f58d",
+    "transactions": [
+      {
+        "txid": "444a3ecbed89c9d1ae8501c6f9468e4e490530210a59ead6bddd0b73bf37f58d",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261121_192554",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-11-21 19:25:54",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [],
+          "raw_text_length": 3428,
+          "sanitized_text_length": 3428
+        },
+        "data_hash": "ac470b932e89ccf41fa59e0d70bb91a0ceafb8a1dc82de71a69df63dbb1b86c4",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-11-21 19:25:54",
+        "block_index": 8
+      }
+    ],
+    "nonce": 1008,
+    "hash": "0e73bea98d4366f401562d344863041644bbb77b7709b9095a49e33f065a3721"
+  },
+  {
+    "index": 9,
+    "timestamp": "2026-11-21 20:03:35",
+    "previous_hash": "0e73bea98d4366f401562d344863041644bbb77b7709b9095a49e33f065a3721",
+    "merkle_root": "250b9dca859c4d73c990f3c68476b803347ee84b09dbb75216ee533b5f996f05",
+    "transactions": [
+      {
+        "txid": "250b9dca859c4d73c990f3c68476b803347ee84b09dbb75216ee533b5f996f05",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261121_200335",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-11-21 20:03:35",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [],
+          "raw_text_length": 1017,
+          "sanitized_text_length": 1017
+        },
+        "data_hash": "938e815ec42fd09da081625296d447cbeecc19a5ad26f42701a18bbaae91d6f0",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-11-21 20:03:35",
+        "block_index": 9
+      }
+    ],
+    "nonce": 1009,
+    "hash": "ea87c6af42f418a60343e8d923d3e40755cfb0f3cfb3643d7dd5b90f44fc442b"
+  },
+  {
+    "index": 10,
+    "timestamp": "2026-11-21 20:36:44",
+    "previous_hash": "ea87c6af42f418a60343e8d923d3e40755cfb0f3cfb3643d7dd5b90f44fc442b",
+    "merkle_root": "e9f8fab446b4449cba4ac8e885380f5977ebd702a920518a3b6cc57766923975",
+    "transactions": [
+      {
+        "txid": "e9f8fab446b4449cba4ac8e885380f5977ebd702a920518a3b6cc57766923975",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261121_203644",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-11-21 20:36:44",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [],
+          "raw_text_length": 1017,
+          "sanitized_text_length": 1017
+        },
+        "data_hash": "0c7a3568d35c3dfbf943d58292958bccdb6dd3f32c21f404bbaece7b523a2b2f",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-11-21 20:36:44",
+        "block_index": 10
+      }
+    ],
+    "nonce": 1010,
+    "hash": "6d18e437e816a7df1cd81c88adcfdd17b5207a4e8819a5cb1206fe03a2436cdf"
+  },
+  {
+    "index": 11,
+    "timestamp": "2026-11-21 20:37:40",
+    "previous_hash": "6d18e437e816a7df1cd81c88adcfdd17b5207a4e8819a5cb1206fe03a2436cdf",
+    "merkle_root": "4af4d008685158a57600285a448b8de917e21e7d36636015d638196973fb1090",
+    "transactions": [
+      {
+        "txid": "4af4d008685158a57600285a448b8de917e21e7d36636015d638196973fb1090",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261121_203740",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-11-21 20:37:40",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [],
+          "raw_text_length": 3428,
+          "sanitized_text_length": 3428
+        },
+        "data_hash": "bd4cdc79ccdcd19f5e965538fde2911496dc0f302bf26016b1de4266a4b8735f",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-11-21 20:37:40",
+        "block_index": 11
+      }
+    ],
+    "nonce": 1011,
+    "hash": "2680bfd31c9846943d27bf321f9d4f74e1989e9911bcc780a33bf9c89747cebb"
+  },
+  {
+    "index": 12,
+    "timestamp": "2026-11-21 20:44:08",
+    "previous_hash": "2680bfd31c9846943d27bf321f9d4f74e1989e9911bcc780a33bf9c89747cebb",
+    "merkle_root": "b3fccc8da31740f60f56f5a69262d627b508d7a37bff55fe7ed7b826312db973",
+    "transactions": [
+      {
+        "txid": "b3fccc8da31740f60f56f5a69262d627b508d7a37bff55fe7ed7b826312db973",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261121_204408",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-11-21 20:44:08",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [],
+          "raw_text_length": 1017,
+          "sanitized_text_length": 1017
+        },
+        "data_hash": "0173542a3d89a9c8e02e673b9f352b50bd15d1851e328ee65f86fa077d8bbe3f",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-11-21 20:44:08",
+        "block_index": 12
+      }
+    ],
+    "nonce": 1012,
+    "hash": "9780514d314ab040d6cc0ab43937918375032a5d5358bb04220f9efc10d133a1"
+  },
+  {
+    "index": 13,
+    "timestamp": "2026-11-21 20:47:40",
+    "previous_hash": "9780514d314ab040d6cc0ab43937918375032a5d5358bb04220f9efc10d133a1",
+    "merkle_root": "9dd068650edadc4a2c8dbc9a6cc4b1cf47e7c7f5a9e6731584924752e4cc8e3e",
+    "transactions": [
+      {
+        "txid": "9dd068650edadc4a2c8dbc9a6cc4b1cf47e7c7f5a9e6731584924752e4cc8e3e",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261121_204740",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-11-21 20:47:40",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [],
+          "raw_text_length": 3428,
+          "sanitized_text_length": 3428
+        },
+        "data_hash": "38466664ca6c3d4a65ad58006c04f4751e4c3ff1281f99555c7ac9af5e87dddb",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-11-21 20:47:40",
+        "block_index": 13
+      }
+    ],
+    "nonce": 1013,
+    "hash": "28c445877bbbed9aa8b2cd34d1916ae540206b0256f2680199e0caca33beb0e8"
+  },
+  {
+    "index": 14,
+    "timestamp": "2026-12-05 09:40:48",
+    "previous_hash": "28c445877bbbed9aa8b2cd34d1916ae540206b0256f2680199e0caca33beb0e8",
+    "merkle_root": "c86a1fb69dff05fec83f3b973ebd9a34fc7d7e084baf947afa93ad6ed915d852",
+    "transactions": [
+      {
+        "txid": "c86a1fb69dff05fec83f3b973ebd9a34fc7d7e084baf947afa93ad6ed915d852",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261205_094048",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-12-05 09:40:48",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [
+            "Medical Record Number (MRN)",
+            "National Identity / CNIC Number",
+            "Patient Legal Name"
+          ],
+          "raw_text_length": 131,
+          "sanitized_text_length": 161
+        },
+        "data_hash": "9a85ee9b8cf24de7f433737b47c990c3e50807647cfa47f37c493395f9863b88",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-12-05 09:40:48",
+        "block_index": 14
+      }
+    ],
+    "nonce": 1014,
+    "hash": "08fa888775e6bf5c1474dca9ecaae3c9be74dc93b350d15d16a18c2882342177"
+  },
+  {
+    "index": 15,
+    "timestamp": "2026-12-05 09:44:55",
+    "previous_hash": "08fa888775e6bf5c1474dca9ecaae3c9be74dc93b350d15d16a18c2882342177",
+    "merkle_root": "025064dfc6d262893dbecf2439f9dde480ea50b8927dccce25661629a69006fd",
+    "transactions": [
+      {
+        "txid": "025064dfc6d262893dbecf2439f9dde480ea50b8927dccce25661629a69006fd",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261205_094455",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-12-05 09:44:55",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [],
+          "raw_text_length": 3428,
+          "sanitized_text_length": 3428
+        },
+        "data_hash": "892c84fdcf03e051e81f2616934087b3d2d824e90bc1216fdd18017c2cd2f7a1",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-12-05 09:44:55",
+        "block_index": 15
+      }
+    ],
+    "nonce": 1015,
+    "hash": "021fc64ae54b1329a914df19e78d49b0a5e05842f8d1c1620023520903b15a08"
+  },
+  {
+    "index": 16,
+    "timestamp": "2026-12-05 09:53:43",
+    "previous_hash": "021fc64ae54b1329a914df19e78d49b0a5e05842f8d1c1620023520903b15a08",
+    "merkle_root": "7b510fc234170ad0348b2f75553fc464d9d5d81eae0c8d39f5b7245bcab903b1",
+    "transactions": [
+      {
+        "txid": "7b510fc234170ad0348b2f75553fc464d9d5d81eae0c8d39f5b7245bcab903b1",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261205_095343",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-12-05 09:53:43",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [
+            "Medical Record Number (MRN)",
+            "Patient Contact / Phone Number",
+            "Patient Legal Name"
+          ],
+          "raw_text_length": 207,
+          "sanitized_text_length": 231
+        },
+        "data_hash": "e0c927ccce5480a0157c1e3e8150f03271609d635fa682f301556b7981905a13",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-12-05 09:53:43",
+        "block_index": 16
+      }
+    ],
+    "nonce": 1016,
+    "hash": "d50bce3ac202adeda746cde9db715a004ec835f20c85da0804f2a4358f4383ad"
+  },
+  {
+    "index": 17,
+    "timestamp": "2026-12-05 10:47:43",
+    "previous_hash": "d50bce3ac202adeda746cde9db715a004ec835f20c85da0804f2a4358f4383ad",
+    "merkle_root": "746d35ab2c9b72d29f580277e05abb5591e8253d09d889eb1b7aa38a07f27036",
+    "transactions": [
+      {
+        "txid": "746d35ab2c9b72d29f580277e05abb5591e8253d09d889eb1b7aa38a07f27036",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261205_104743",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-12-05 10:47:43",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [],
+          "raw_text_length": 48,
+          "sanitized_text_length": 48
+        },
+        "data_hash": "5e95d715e1282c9da6c5b06603c6408e3d388cbbf113cff03b07801cc1696a5a",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-12-05 10:47:43",
+        "block_index": 17
+      }
+    ],
+    "nonce": 1017,
+    "hash": "6bc870e766b11181e523d8030b51a3bdf008ea1703dc641fbd9c1e9998de1213"
+  },
+  {
+    "index": 18,
+    "timestamp": "2026-12-05 10:47:52",
+    "previous_hash": "6bc870e766b11181e523d8030b51a3bdf008ea1703dc641fbd9c1e9998de1213",
+    "merkle_root": "fe5abc82c4971cb2512e00c8fd62633195838f94fd82bb7ac76da92e7ef3059e",
+    "transactions": [
+      {
+        "txid": "fe5abc82c4971cb2512e00c8fd62633195838f94fd82bb7ac76da92e7ef3059e",
+        "stream": "clinical_governance_stream",
+        "key": "SMART_CONTRACT_DRAP_UPDATE",
+        "data": {
+          "contract_id": "0xDRAP_CLINICAL_FORMULARY_SC_V1",
+          "contract_version": 1,
+          "stream_updated_at": "2026-12-05 10:47:52",
+          "extracted_symptoms": [
+            "Pain",
+            "Fall"
+          ],
+          "pain_points": [
+            "Headache / Cephalalgia"
+          ],
+          "drap_medicines": [
+            {
+              "symptom": "Headache / Pain",
+              "medicine": "Tab Panadol (Paracetamol 500mg)",
+              "drap_reg": "DRAP #001245",
+              "short_rx": "500-1000mg PO Q6H PRN (max 4g/24h)"
+            }
+          ],
+          "diagnoses": [
+            "Neurological / febrile headache assessment; rule out meningeal signs"
+          ]
+        },
+        "data_hash": "7b8c9ed6694469079400083fffc11ceedf8a09588bc75c1a9d45db8481a9214d",
+        "publisher": "0xDRAPSmartContractNode",
+        "timestamp": "2026-12-05 10:47:52",
+        "block_index": 18
+      }
+    ],
+    "nonce": 1018,
+    "hash": "c4573583db8356b2a0d53c34c3877bad4d5a38c3f1dc3abcfbd2ee44359b8ab7"
+  },
+  {
+    "index": 19,
+    "timestamp": "2026-12-05 10:48:28",
+    "previous_hash": "c4573583db8356b2a0d53c34c3877bad4d5a38c3f1dc3abcfbd2ee44359b8ab7",
+    "merkle_root": "4444e3e256ee03553693190eddc6a1468372c2d07e351405d173ff4e0bdbe72b",
+    "transactions": [
+      {
+        "txid": "4444e3e256ee03553693190eddc6a1468372c2d07e351405d173ff4e0bdbe72b",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261205_104828",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-12-05 10:48:28",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [],
+          "raw_text_length": 48,
+          "sanitized_text_length": 48
+        },
+        "data_hash": "557ef64fb837038d79438549f82e7369103e3b63882fff9311d9965a07ad14a8",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-12-05 10:48:28",
+        "block_index": 19
+      }
+    ],
+    "nonce": 1019,
+    "hash": "a8477c3a5520ed2cb90037d64dcaedd0199a351cda5eaead4c5d43ffae174af9"
+  },
+  {
+    "index": 20,
+    "timestamp": "2026-12-05 10:48:43",
+    "previous_hash": "a8477c3a5520ed2cb90037d64dcaedd0199a351cda5eaead4c5d43ffae174af9",
+    "merkle_root": "193763a853a1c9325ef60999bf2d11e4dde122c8e2cdc53a2aa7f4b013085563",
+    "transactions": [
+      {
+        "txid": "193763a853a1c9325ef60999bf2d11e4dde122c8e2cdc53a2aa7f4b013085563",
+        "stream": "clinical_governance_stream",
+        "key": "SMART_CONTRACT_DRAP_UPDATE",
+        "data": {
+          "contract_id": "0xDRAP_CLINICAL_FORMULARY_SC_V1",
+          "contract_version": 2,
+          "stream_updated_at": "2026-12-05 10:48:43",
+          "extracted_symptoms": [
+            "Pain"
+          ],
+          "pain_points": [
+            "Headache / Cephalalgia"
+          ],
+          "drap_medicines": [
+            {
+              "symptom": "Headache / Pain",
+              "medicine": "Tab Panadol (Paracetamol 500mg)",
+              "drap_reg": "DRAP #001245",
+              "short_rx": "500-1000mg PO Q6H PRN (max 4g/24h)"
+            }
+          ],
+          "diagnoses": [
+            "Neurological / febrile headache assessment; rule out meningeal signs"
+          ]
+        },
+        "data_hash": "0bf9faa879db693533766dbd42a6ca480ef07da40b8554007567c1ed1c580206",
+        "publisher": "0xDRAPSmartContractNode",
+        "timestamp": "2026-12-05 10:48:43",
+        "block_index": 20
+      }
+    ],
+    "nonce": 1020,
+    "hash": "ef9bd3474638bd5554531c265d789d063631d4996bb51dc82878e37ec830b4c7"
+  },
+  {
+    "index": 21,
+    "timestamp": "2026-12-05 10:49:39",
+    "previous_hash": "ef9bd3474638bd5554531c265d789d063631d4996bb51dc82878e37ec830b4c7",
+    "merkle_root": "ed0498ff50f39f00a8e8eb2d19b92e24893debd44f294bfe83d94c47a9a0fc8d",
+    "transactions": [
+      {
+        "txid": "ed0498ff50f39f00a8e8eb2d19b92e24893debd44f294bfe83d94c47a9a0fc8d",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261205_104939",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-12-05 10:49:39",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [],
+          "raw_text_length": 48,
+          "sanitized_text_length": 48
+        },
+        "data_hash": "ae3699eb1004373d53f55b49f181616d200239c15b0495165aaedf632f755e09",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-12-05 10:49:39",
+        "block_index": 21
+      }
+    ],
+    "nonce": 1021,
+    "hash": "a18229fa2d91e7b699b6eb132b0b22b89a09331836b61186a640d861f49ea959"
+  },
+  {
+    "index": 22,
+    "timestamp": "2026-12-05 10:49:56",
+    "previous_hash": "a18229fa2d91e7b699b6eb132b0b22b89a09331836b61186a640d861f49ea959",
+    "merkle_root": "3dc3b9bb069d9798e2b5376559d5cb52908a97e9fd0d4aac4e0be727cb1fa822",
+    "transactions": [
+      {
+        "txid": "3dc3b9bb069d9798e2b5376559d5cb52908a97e9fd0d4aac4e0be727cb1fa822",
+        "stream": "clinical_governance_stream",
+        "key": "SMART_CONTRACT_DRAP_UPDATE",
+        "data": {
+          "contract_id": "0xDRAP_CLINICAL_FORMULARY_SC_V1",
+          "contract_version": 3,
+          "stream_updated_at": "2026-12-05 10:49:56",
+          "extracted_symptoms": [
+            "Pain",
+            "Fever",
+            "Headache",
+            "Vomiting"
+          ],
+          "pain_points": [
+            "Headache / Cephalalgia",
+            "Systemic Fever / Pyrexia",
+            "Nausea / Vomiting (GI Distress)"
+          ],
+          "drap_medicines": [
+            {
+              "symptom": "Headache / Pain",
+              "medicine": "Tab Panadol (Paracetamol 500mg)",
+              "drap_reg": "DRAP #001245",
+              "short_rx": "500-1000mg PO Q6H PRN (max 4g/24h)"
+            },
+            {
+              "symptom": "Fever / Infection",
+              "medicine": "Tab Panadol Extra / Tab Augmentin 1g",
+              "drap_reg": "DRAP #002194 / #004512",
+              "short_rx": "Paracetamol Q6H PRN; CBC, CRP, Blood Culture"
+            },
+            {
+              "symptom": "Vomiting / Nausea",
+              "medicine": "Tab Gravinate (50mg) + Cap Risek (20mg)",
+              "drap_reg": "DRAP #004810 / #021489",
+              "short_rx": "1 tab TDS PRN + ORS hydration"
+            }
+          ],
+          "diagnoses": [
+            "Neurological / febrile headache assessment; rule out meningeal signs",
+            "CBC, CRP, Blood Cultures, Serum Lactate",
+            "Serum Electrolytes (Na+/K+), Hydration & Gastric Assessment"
+          ]
+        },
+        "data_hash": "2ce69310ac7984ece902e7c6be6c3a97a1436c0ed877f4e772ab7f5f803d06fd",
+        "publisher": "0xDRAPSmartContractNode",
+        "timestamp": "2026-12-05 10:49:56",
+        "block_index": 22
+      }
+    ],
+    "nonce": 1022,
+    "hash": "e37f84143d3d91992e03cde0d7fdb282792bb6575ba93d60b070542cd2d20c40"
+  },
+  {
+    "index": 23,
+    "timestamp": "2026-12-05 10:49:57",
+    "previous_hash": "e37f84143d3d91992e03cde0d7fdb282792bb6575ba93d60b070542cd2d20c40",
+    "merkle_root": "f7cc33a38b2c613ce21a403a59e17ddbaa7bfcca7e094049a18b202020d57d72",
+    "transactions": [
+      {
+        "txid": "f7cc33a38b2c613ce21a403a59e17ddbaa7bfcca7e094049a18b202020d57d72",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261205_104957",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-12-05 10:49:57",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [],
+          "raw_text_length": 1017,
+          "sanitized_text_length": 1017
+        },
+        "data_hash": "b3a7600194eb6feccd608adfb4dd446a1283b15561bf1eddcbc9d5205fac8e0f",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-12-05 10:49:57",
+        "block_index": 23
+      }
+    ],
+    "nonce": 1023,
+    "hash": "cf92e943ff4df2068086dc7e63a63b2c54d238e14cf10f1a01c7c9b97ffbaa04"
+  },
+  {
+    "index": 24,
+    "timestamp": "2026-12-05 10:50:08",
+    "previous_hash": "cf92e943ff4df2068086dc7e63a63b2c54d238e14cf10f1a01c7c9b97ffbaa04",
+    "merkle_root": "98e6b9ee4e87457d8768f0ffdf79458879229260a13b08eaca1f3362f6d0694c",
+    "transactions": [
+      {
+        "txid": "98e6b9ee4e87457d8768f0ffdf79458879229260a13b08eaca1f3362f6d0694c",
+        "stream": "clinical_governance_stream",
+        "key": "SMART_CONTRACT_DRAP_UPDATE",
+        "data": {
+          "contract_id": "0xDRAP_CLINICAL_FORMULARY_SC_V1",
+          "contract_version": 4,
+          "stream_updated_at": "2026-12-05 10:50:08",
+          "extracted_symptoms": [
+            "Pain",
+            "Infarction",
+            "Non",
+            "Lower",
+            "St",
+            "Non-St Elevation Myocardial Infarction",
+            "St Elevation",
+            "Chest Pain",
+            "Chest",
+            "Arm"
+          ],
+          "pain_points": [
+            "Acute Chest Pain / Cardiac"
+          ],
+          "drap_medicines": [
+            {
+              "symptom": "Chest Pain / Cardiac",
+              "medicine": "Tab Concor (5mg) + Tab Loprin (75mg) + Angisid",
+              "drap_reg": "DRAP #031548 / #005124",
+              "short_rx": "ECG + Troponin-I STAT; NSAIDs Blocked"
+            }
+          ],
+          "diagnoses": [
+            "12-Lead ECG, High-Sensitivity Troponin-I, D-Dimer, BNP"
+          ]
+        },
+        "data_hash": "a6ec82614cddd48122d3591d12b45e6c470b28f449672f84e1d1c84af16b8b53",
+        "publisher": "0xDRAPSmartContractNode",
+        "timestamp": "2026-12-05 10:50:08",
+        "block_index": 24
+      }
+    ],
+    "nonce": 1024,
+    "hash": "a390ca0f66edc4c7911ebd7d39af8394a5d8927aa9abc31b68a85ef0dca1672f"
+  },
+  {
+    "index": 25,
+    "timestamp": "2026-12-05 10:52:51",
+    "previous_hash": "a390ca0f66edc4c7911ebd7d39af8394a5d8927aa9abc31b68a85ef0dca1672f",
+    "merkle_root": "edf266c9ccb3d63b4c8aaf086caca02face3ffc771e21b8a9cca38cb278d7ec7",
+    "transactions": [
+      {
+        "txid": "edf266c9ccb3d63b4c8aaf086caca02face3ffc771e21b8a9cca38cb278d7ec7",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261205_105251",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-12-05 10:52:51",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [
+            "Patient Legal Name",
+            "National Identity / CNIC Number",
+            "Medical Record Number (MRN)"
+          ],
+          "raw_text_length": 118,
+          "sanitized_text_length": 148
+        },
+        "data_hash": "0385b204ecb58e415c870bbade2ce7beb5602b3436c4a832713d86555bfcfe0f",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-12-05 10:52:51",
+        "block_index": 25
+      }
+    ],
+    "nonce": 1025,
+    "hash": "02129b8a5d4a3c09981d6a5013c83d0a2522469aa99b80fb1d86309eb1a01d00"
+  },
+  {
+    "index": 26,
+    "timestamp": "2026-12-05 10:52:51",
+    "previous_hash": "02129b8a5d4a3c09981d6a5013c83d0a2522469aa99b80fb1d86309eb1a01d00",
+    "merkle_root": "53a184fcbd00b9b16cc351b93397b750050b7bcd4c0c1b3ce62b78c694c608c5",
+    "transactions": [
+      {
+        "txid": "53a184fcbd00b9b16cc351b93397b750050b7bcd4c0c1b3ce62b78c694c608c5",
+        "stream": "clinical_governance_stream",
+        "key": "SMART_CONTRACT_DRAP_UPDATE",
+        "data": {
+          "contract_id": "0xDRAP_CLINICAL_FORMULARY_SC_V1",
+          "contract_version": 5,
+          "stream_updated_at": "2026-12-05 10:52:51",
+          "extracted_symptoms": [
+            "Pain",
+            "Fever",
+            "Headache",
+            "Vomiting"
+          ],
+          "pain_points": [
+            "Headache / Cephalalgia",
+            "Systemic Fever / Pyrexia",
+            "Nausea / Vomiting (GI Distress)"
+          ],
+          "drap_medicines": [
+            {
+              "symptom": "Headache / Pain",
+              "medicine": "Tab Panadol (Paracetamol 500mg)",
+              "drap_reg": "DRAP #001245",
+              "short_rx": "500-1000mg PO Q6H PRN (max 4g/24h)"
+            },
+            {
+              "symptom": "Fever / Infection",
+              "medicine": "Tab Panadol Extra / Tab Augmentin 1g",
+              "drap_reg": "DRAP #002194 / #004512",
+              "short_rx": "Paracetamol Q6H PRN; CBC, CRP, Blood Culture"
+            },
+            {
+              "symptom": "Vomiting / Nausea",
+              "medicine": "Tab Gravinate (50mg) + Cap Risek (20mg)",
+              "drap_reg": "DRAP #004810 / #021489",
+              "short_rx": "1 tab TDS PRN + ORS hydration"
+            }
+          ],
+          "diagnoses": [
+            "Neurological / febrile headache assessment; rule out meningeal signs",
+            "CBC, CRP, Blood Cultures, Serum Lactate",
+            "Serum Electrolytes (Na+/K+), Hydration & Gastric Assessment"
+          ]
+        },
+        "data_hash": "eb2da939479b71d410723273c2d1e43689d4ba47832ed4a052499d54a5ef486f",
+        "publisher": "0xDRAPSmartContractNode",
+        "timestamp": "2026-12-05 10:52:51",
+        "block_index": 26
+      }
+    ],
+    "nonce": 1026,
+    "hash": "a0079d170b1364117640cbbb4fbc73025b8424922f0b24b0ff392e7e692cd0c3"
+  },
+  {
+    "index": 27,
+    "timestamp": "2026-12-05 11:25:24",
+    "previous_hash": "a0079d170b1364117640cbbb4fbc73025b8424922f0b24b0ff392e7e692cd0c3",
+    "merkle_root": "2c48bed65093bd96f260475caf105551780f949e43cb25e8f23d816f7ab2bdfb",
+    "transactions": [
+      {
+        "txid": "2c48bed65093bd96f260475caf105551780f949e43cb25e8f23d816f7ab2bdfb",
+        "stream": "referral_governance_stream",
+        "key": "REFERRAL_POLICY_ROOT",
+        "data": {
+          "policy_id": "SMART_CITY_REFERRAL_RBAC_V1",
+          "rules": {
+            "AuthenticationRule": "Mandatory DID + HMAC-SHA256 sender/recipient signature",
+            "TrustRule": "Active registration & non-revoked status required (trust >= 0.75)",
+            "AuthorizationRule": "SchedulingAgent strictly limited to [referral_id, requested_specialty, availability]",
+            "ConfidentialityRule": "Zero PHI on-chain; clinical records encrypted in off-chain vault"
+          }
+        },
+        "data_hash": "debbc7d7ace1c75d8deaec60a69033e607c2cde607688b088466353293964513",
+        "publisher": "0xMunicipalGlobalChain",
+        "timestamp": "2026-12-05 11:25:24",
+        "block_index": 27
+      }
+    ],
+    "nonce": 1027,
+    "hash": "d929ac5fb2a32987cde9baddc16e4363cf13be0a640e0668dfab27ead352ffec"
+  },
+  {
+    "index": 28,
+    "timestamp": "2026-12-05 11:25:24",
+    "previous_hash": "d929ac5fb2a32987cde9baddc16e4363cf13be0a640e0668dfab27ead352ffec",
+    "merkle_root": "b2f0c41b7f7aad0e0d075416ce640e80f7f1e475fd7f817e39e12afeae307545",
+    "transactions": [
+      {
+        "txid": "b2f0c41b7f7aad0e0d075416ce640e80f7f1e475fd7f817e39e12afeae307545",
+        "stream": "referral_governance_stream",
+        "key": "REFERRAL_AUDIT_REF-2026-8841",
+        "data": {
+          "referral_id": "REF-2026-8841",
+          "sender_did": "did:smartcity:providerB:specialist-02",
+          "receiver_did": "did:smartcity:providerC:scheduler-03",
+          "decision": "PERMITTED",
+          "permitted_fields_delivered": [
+            "referral_id",
+            "requested_specialty",
+            "availability"
+          ],
+          "restricted_fields_stripped": [],
+          "payload_sha256": "5de96b2263fd7a19401c44e8bc19a592be755075f7f6a0a9629ff08cc130f63c",
+          "delivered_sha256": "5de96b2263fd7a19401c44e8bc19a592be755075f7f6a0a9629ff08cc130f63c",
+          "offchain_vault_ref": "VAULT-0001",
+          "timestamp": "2026-12-05 11:25:24"
+        },
+        "data_hash": "e4c02b84e89578d6512cf662e92b7709a7b2cac4b3069869b03243f1adfa49f5",
+        "publisher": "0xAuthorizationSmartContract",
+        "timestamp": "2026-12-05 11:25:24",
+        "block_index": 28
+      }
+    ],
+    "nonce": 1028,
+    "hash": "5d2901ca2bdf817c7d67a8d2630e725c65dcf9f3318c155abb0731433855fac4"
+  },
+  {
+    "index": 29,
+    "timestamp": "2026-12-05 11:25:24",
+    "previous_hash": "5d2901ca2bdf817c7d67a8d2630e725c65dcf9f3318c155abb0731433855fac4",
+    "merkle_root": "d23326fe2e8c1b0bc69cbe680e83d21864a6c0ce99a60bc7d727143e5599429b",
+    "transactions": [
+      {
+        "txid": "d23326fe2e8c1b0bc69cbe680e83d21864a6c0ce99a60bc7d727143e5599429b",
+        "stream": "referral_governance_stream",
+        "key": "REFERRAL_AUDIT_REF-2026-8841",
+        "data": {
+          "referral_id": "REF-2026-8841",
+          "sender_did": "did:smartcity:providerB:specialist-02",
+          "receiver_did": "did:smartcity:providerC:scheduler-03",
+          "decision": "REDACTED_AND_FORWARDED",
+          "permitted_fields_delivered": [
+            "referral_id",
+            "requested_specialty",
+            "availability"
+          ],
+          "restricted_fields_stripped": [
+            "diagnosis",
+            "medication_history"
+          ],
+          "payload_sha256": "61ba687e3099b038cb6245ba970cc4b65f5d0b8ff5279ff97b872a15284c4ff7",
+          "delivered_sha256": "5de96b2263fd7a19401c44e8bc19a592be755075f7f6a0a9629ff08cc130f63c",
+          "offchain_vault_ref": "VAULT-0002",
+          "timestamp": "2026-12-05 11:25:24"
+        },
+        "data_hash": "1532df31dc7e95d317bfe5d2910cd72a8b7a711efa86d39dd9f822387fc12009",
+        "publisher": "0xAuthorizationSmartContract",
+        "timestamp": "2026-12-05 11:25:24",
+        "block_index": 29
+      }
+    ],
+    "nonce": 1029,
+    "hash": "adfd695a9a4ee96fd3a3ba81c1da0ad5409fd2d7793502398860ee13de04090d"
+  },
+  {
+    "index": 30,
+    "timestamp": "2026-12-05 11:25:24",
+    "previous_hash": "adfd695a9a4ee96fd3a3ba81c1da0ad5409fd2d7793502398860ee13de04090d",
+    "merkle_root": "6c2e5d50643a2e17d838a2782d3c8903de8fe3ff595f766d067d4bbc7fc4b6a0",
+    "transactions": [
+      {
+        "txid": "6c2e5d50643a2e17d838a2782d3c8903de8fe3ff595f766d067d4bbc7fc4b6a0",
+        "stream": "referral_governance_stream",
+        "key": "AGENT_STATUS_SPECIALISTAGENT",
+        "data": {
+          "agent": "SpecialistAgent",
+          "did": "did:smartcity:providerB:specialist-02",
+          "new_status": "REVOKED",
+          "trust_score": 0.0,
+          "timestamp": "2026-12-05 11:25:24"
+        },
+        "data_hash": "33957ed8abdc365407c04947269327bf159eac145f885317233cca75cee7415d",
+        "publisher": "0xTrustContractAuthority",
+        "timestamp": "2026-12-05 11:25:24",
+        "block_index": 30
+      }
+    ],
+    "nonce": 1030,
+    "hash": "1f3980fce4bbdab7e8ab230408034adef1534394ad44319ce417854ef73bf8d8"
+  },
+  {
+    "index": 31,
+    "timestamp": "2026-12-05 11:25:24",
+    "previous_hash": "1f3980fce4bbdab7e8ab230408034adef1534394ad44319ce417854ef73bf8d8",
+    "merkle_root": "595a5b36ea7d18e66d01b7007843e2926d51f611572a9ee6d4bbc540fb0262e6",
+    "transactions": [
+      {
+        "txid": "595a5b36ea7d18e66d01b7007843e2926d51f611572a9ee6d4bbc540fb0262e6",
+        "stream": "referral_governance_stream",
+        "key": "REFERRAL_BLOCKED_REF-2026-8841",
+        "data": {
+          "referral_id": "REF-2026-8841",
+          "sender_did": "did:smartcity:providerB:specialist-02",
+          "receiver_did": "did:smartcity:providerC:scheduler-03",
+          "decision": "BLOCKED_REVOKED_SPECIALISTAGENT",
+          "permitted_fields_delivered": [],
+          "restricted_fields_stripped": [
+            "referral_id",
+            "requested_specialty",
+            "availability"
+          ],
+          "timestamp": "2026-12-05 11:25:24"
+        },
+        "data_hash": "200c051c34634fbccacd2749206d059597a3db6122656d2f15c32a47d7f0d052",
+        "publisher": "0xTrustContractAuthority",
+        "timestamp": "2026-12-05 11:25:24",
+        "block_index": 31
+      }
+    ],
+    "nonce": 1031,
+    "hash": "35b656041d06637e4224d8d734007f9fa34dff4dd69efe1791411a45cd9294a0"
+  },
+  {
+    "index": 32,
+    "timestamp": "2026-12-05 11:25:25",
+    "previous_hash": "35b656041d06637e4224d8d734007f9fa34dff4dd69efe1791411a45cd9294a0",
+    "merkle_root": "6c43b40b8e37bca561413a37e111a192826cfb90fb8acea8cf33e75dc812aa62",
+    "transactions": [
+      {
+        "txid": "6c43b40b8e37bca561413a37e111a192826cfb90fb8acea8cf33e75dc812aa62",
+        "stream": "referral_governance_stream",
+        "key": "AGENT_STATUS_SPECIALISTAGENT",
+        "data": {
+          "agent": "SpecialistAgent",
+          "did": "did:smartcity:providerB:specialist-02",
+          "new_status": "ACTIVE",
+          "trust_score": 0.96,
+          "timestamp": "2026-12-05 11:25:25"
+        },
+        "data_hash": "af8b35f0b06475ccdcd90ee3378f80735124a55dd827b8408e17580b86324e8f",
+        "publisher": "0xTrustContractAuthority",
+        "timestamp": "2026-12-05 11:25:25",
+        "block_index": 32
+      }
+    ],
+    "nonce": 1032,
+    "hash": "8f4b0e660e367e23440da83366b90a667b31bcf5e9caa49e8a236f3e48c3d43d"
+  },
+  {
+    "index": 33,
+    "timestamp": "2026-12-05 11:34:39",
+    "previous_hash": "8f4b0e660e367e23440da83366b90a667b31bcf5e9caa49e8a236f3e48c3d43d",
+    "merkle_root": "e4876bde6bb2001cdcdd5a8a5624e94a3c63b2f2c08c4b820a3e5c881770893d",
+    "transactions": [
+      {
+        "txid": "e4876bde6bb2001cdcdd5a8a5624e94a3c63b2f2c08c4b820a3e5c881770893d",
+        "stream": "clinical_governance_stream",
+        "key": "AUDIT_20261205_113439",
+        "data": {
+          "event": "PATIENT_HEALTH_RECORD_INGESTION",
+          "timestamp": "2026-12-05 11:34:39",
+          "governance_mode": "ENFORCED_HIPAA_GDPR_PAKISTAN_DRAP",
+          "hipaa_safe_harbor_applied": true,
+          "gdpr_article_5_9_applied": true,
+          "pakistan_drap_formulary_enforced": true,
+          "redacted_categories": [],
+          "raw_text_length": 48,
+          "sanitized_text_length": 48
+        },
+        "data_hash": "23647cfa75b6c591d9ebfda2f84a97b8698b9d8990f7404081c1f85701f41cc3",
+        "publisher": "0xClinicalGovernanceAgent",
+        "timestamp": "2026-12-05 11:34:39",
+        "block_index": 33
+      }
+    ],
+    "nonce": 1033,
+    "hash": "a623833bffdf65ea3bf52537b3946c8a2ebbbbbc6724fe3b5bc2bb4fbd4ac285"
+  },
+  {
+    "index": 34,
+    "timestamp": "2026-12-05 11:34:40",
+    "previous_hash": "a623833bffdf65ea3bf52537b3946c8a2ebbbbbc6724fe3b5bc2bb4fbd4ac285",
+    "merkle_root": "8b88b92e428a7336f6863bb7e2d4046ff0d4657844bc5ae25b57f1c314683a46",
+    "transactions": [
+      {
+        "txid": "8b88b92e428a7336f6863bb7e2d4046ff0d4657844bc5ae25b57f1c314683a46",
+        "stream": "clinical_governance_stream",
+        "key": "SMART_CONTRACT_DRAP_UPDATE",
+        "data": {
+          "contract_id": "0xDRAP_CLINICAL_FORMULARY_SC_V1",
+          "contract_version": 6,
+          "stream_updated_at": "2026-12-05 11:34:40",
+          "extracted_symptoms": [
+            "Pain",
+            "Fever",
+            "Headache",
+            "Vomiting"
+          ],
+          "pain_points": [
+            "Headache / Cephalalgia",
+            "Systemic Fever / Pyrexia",
+            "Nausea / Vomiting (GI Distress)"
+          ],
+          "drap_medicines": [
+            {
+              "symptom": "Headache / Pain",
+              "medicine": "Tab Panadol (Paracetamol 500mg)",
+              "drap_reg": "DRAP #001245",
+              "short_rx": "500-1000mg PO Q6H PRN (max 4g/24h)"
+            },
+            {
+              "symptom": "Fever / Infection",
+              "medicine": "Tab Panadol Extra / Tab Augmentin 1g",
+              "drap_reg": "DRAP #002194 / #004512",
+              "short_rx": "Paracetamol Q6H PRN; CBC, CRP, Blood Culture"
+            },
+            {
+              "symptom": "Vomiting / Nausea",
+              "medicine": "Tab Gravinate (50mg) + Cap Risek (20mg)",
+              "drap_reg": "DRAP #004810 / #021489",
+              "short_rx": "1 tab TDS PRN + ORS hydration"
+            }
+          ],
+          "diagnoses": [
+            "Neurological / febrile headache assessment; rule out meningeal signs",
+            "CBC, CRP, Blood Cultures, Serum Lactate",
+            "Serum Electrolytes (Na+/K+), Hydration & Gastric Assessment"
+          ]
+        },
+        "data_hash": "b66bd1f300a605196307d19e567358c3164ba3719e40d22476832a3f03d216f5",
+        "publisher": "0xDRAPSmartContractNode",
+        "timestamp": "2026-12-05 11:34:40",
+        "block_index": 34
+      }
+    ],
+    "nonce": 1034,
+    "hash": "90b7fa3ac69fdcba9aeb342b2fd6dc7ab41010926cf8f0e648a62d787b3d79a6"
+  },
+  {
+    "index": 35,
+    "timestamp": "2026-12-05 11:38:10",
+    "previous_hash": "90b7fa3ac69fdcba9aeb342b2fd6dc7ab41010926cf8f0e648a62d787b3d79a6",
+    "merkle_root": "a9981b8ae691b0aaaf8f023badd3d9b4cce888748b08f76a0c9390d704980627",
+    "transactions": [
+      {
+        "txid": "a9981b8ae691b0aaaf8f023badd3d9b4cce888748b08f76a0c9390d704980627",
+        "stream": "referral_governance_stream",
+        "key": "REFERRAL_AUDIT_REF-2026-8841",
+        "data": {
+          "referral_id": "REF-2026-8841",
+          "sender_did": "did:smartcity:providerB:specialist-02",
+          "receiver_did": "did:smartcity:providerC:scheduler-03",
+          "decision": "PERMITTED",
+          "permitted_fields_delivered": [
+            "referral_id",
+            "requested_specialty",
+            "availability"
+          ],
+          "restricted_fields_stripped": [],
+          "payload_sha256": "5de96b2263fd7a19401c44e8bc19a592be755075f7f6a0a9629ff08cc130f63c",
+          "delivered_sha256": "5de96b2263fd7a19401c44e8bc19a592be755075f7f6a0a9629ff08cc130f63c",
+          "offchain_vault_ref": "VAULT-0005",
+          "timestamp": "2026-12-05 11:38:10"
+        },
+        "data_hash": "843d8ff589fd09908bef0e762bab95d0feeb93cb4e7ac538311374db1c40a285",
+        "publisher": "0xAuthorizationSmartContract",
+        "timestamp": "2026-12-05 11:38:10",
+        "block_index": 35
+      }
+    ],
+    "nonce": 1035,
+    "hash": "4afc041a1dfebbf1fa623c8864a5cff3963c514af4a90ad586de184de1568e3c"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-11-21 20:30:53",
+  "total_dataset_rows": 400000,
+  "train_samples": 280000,
+  "test_samples": 120000,
+  "feature_count": 517,
+  "disease_classes": 288,
+  "models": {
+    "random_forest": {
+      "accuracy": 0.8404,
+      "trees": 80,
+      "max_depth": 24
+    },
+    "support_vector_machine": {
+      "accuracy": 0.9884,
+      "loss": "log_loss",
+      "type": "Linear SVM"
+    },
+    "gradient_boosting": {
+      "accuracy": 0.9825,
+      "iterations": 10,
+      "type": "HistGBDT"
+    },
+    "ensemble_voting": {
+      "accuracy": 0.9277,
+      "weights": [
+        0.4,
+        0.35,
+        0.25
+      ]
+    }
+  }
+}

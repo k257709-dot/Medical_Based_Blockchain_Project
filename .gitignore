@@ -1,0 +1,15 @@
+# Python Virtual Environment & Cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Dataset, Model Weights (>100MB GitHub limit), and Temp Files
+1D3C2B20
+combined_mimic_400k_517.csv
+Trained_Model/model.safetensors
+
+# Generated Reports & Runtime Logs
+reports/*.pdf
+scratch/
+*.log
